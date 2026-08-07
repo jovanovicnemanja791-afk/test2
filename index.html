@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lokomoto Centar — Edukacija: bol u leđima</title>
+<meta name="description" content="Dvodnevna edukacija uživo o proceni i rehabilitaciji bola u donjem delu leđa. 31.10.2026, Lokomoto centar, Beograd.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="nav" id="siteNav" style="position:sticky;top:0;z-index:20;background:var(--color-bg);gap:clamp(14px,3vw,28px);padding:14px clamp(20px,5vw,48px);flex-wrap:nowrap;">
+  <a href="#vrh" style="margin-right:auto;display:flex;align-items:center;text-decoration:none;">
+    <img src="assets/logo.png" alt="Lokomoto Centar" style="height:64px;width:auto;" />
+  </a>
+  <button id="navBurger" type="button" aria-label="Otvori meni" aria-expanded="false" style="display:none;align-items:center;justify-content:center;width:44px;height:44px;background:transparent;border:1px solid var(--color-divider);border-radius:10px;cursor:pointer;color:var(--color-text);padding:0;flex:none;">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <nav id="navLinks" aria-label="Glavni meni" style="display:flex;align-items:center;gap:clamp(14px,3vw,28px);">
+    <a href="#problem" style="font-size:16px;">Problem</a>
+    <a href="#sadrzaj" style="font-size:16px;">Sadržaj</a>
+    <a href="#ponuda" style="font-size:16px;">Ponuda</a>
+    <a href="#kako-do-nas" style="font-size:16px;">Kako do nas</a>
+    <a href="#ponuda" class="btn btn-primary" style="font-size:15px;">Rezerviši mesto</a>
+  </nav>
+</header>
+
+<main>
+<section class="reveal" id="vrh" style="position:relative;overflow:hidden;background:linear-gradient(180deg,#e6f3f9 0%,var(--color-bg) 62%);padding:clamp(56px,9vw,112px) 0 var(--pad-y);">
+  <div aria-hidden="true" style="position:absolute;inset:0;z-index:0;">
+    <video class="heroVid" src="assets/hero-1.mp4" muted playsinline autoplay preload="auto" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;"></video>
+    <video class="heroVid" src="assets/hero-2.mp4" muted playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;"></video>
+    <video class="heroVid" src="assets/hero-3.mp4" muted playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;"></video>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(230,243,249,.42) 0%,rgba(243,242,242,.55) 58%,var(--color-bg) 100%);"></div>
+  </div>
+  <div style="position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <span class="tag tag-outline" style="letter-spacing:.06em;text-transform:uppercase;font-size:12px;">Dvodnevna edukacija uživo · Beograd</span>
+    <h1 style="font-size:clamp(38px,6vw,74px);line-height:1.04;letter-spacing:-0.02em;margin:28px 0 0;max-width:16ch;">
+      <span style="display:block;">Problem nije što ne znaš dovoljno tehnika.</span>
+      <span style="display:block;">Problem je što nemaš sistem.</span>
+    </h1>
+    <p style="font-size:clamp(18px,2vw,21px);line-height:1.6;color:var(--ink-70);max-width:60ch;margin:28px 0 0;">
+      Dvodnevna edukacija uživo o proceni i rehabilitaciji bola u donjem delu leđa. Ne učiš novu listu vežbi. Učiš kako da razmišljaš pred pacijentom, po kriterijumima koje možeš da primeniš već od ponedeljka.
+    </p>
+    <div style="margin-top:36px;">
+      <a href="#ponuda" class="btn btn-primary" style="font-size:15px;padding:14px 24px;">Rezerviši mesto</a>
+    </div>
+    <p style="margin:22px 0 0;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-70);font-weight:700;">31.10.2026 &nbsp;·&nbsp; Lokomoto centar, Beograd &nbsp;·&nbsp; 20 mesta</p>
+  </div>
+</section>
+
+<section class="reveal" id="problem" style="padding:var(--pad-y) 0;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);border-top:2px solid var(--color-divider);padding-top:var(--pad-y);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Kako to izgleda u praksi</span>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;margin:0;max-width:20ch;">Znaš anatomiju. Znaš tehnike. Pa ipak, previše puta pogađaš.</h2>
+    <p style="font-size:19px;line-height:1.65;color:var(--ink-70);max-width:62ch;margin:28px 0 0;">
+      Pacijent uđe sa bolom u leđima. Odslušaš, opipaš, izabereš vežbe koje inače daješ. Kod jednog to proradi. Kod drugog, sa istom dijagnozom, ne pomeri se ništa. I ne znaš zašto.
+    </p>
+    <ul style="list-style:none;margin:40px 0 0;padding:0;display:grid;gap:0;max-width:820px;">
+      <li style="display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--color-divider);">
+        <span style="flex:none;width:10px;height:10px;background:var(--color-accent);margin-top:9px;"></span>
+        <span style="line-height:1.55;">Znaš gomilu tehnika, ali ne znaš koju da izabereš za konkretnog pacijenta.</span>
+      </li>
+      <li style="display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--color-divider);">
+        <span style="flex:none;width:10px;height:10px;background:var(--color-accent);margin-top:9px;"></span>
+        <span style="line-height:1.55;">Radiš po receptu za dijagnozu, pa ista terapija kod jednog radi a kod drugog ne.</span>
+      </li>
+      <li style="display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--color-divider);">
+        <span style="flex:none;width:10px;height:10px;background:var(--color-accent);margin-top:9px;"></span>
+        <span style="line-height:1.55;">Ne znaš kada je pacijent spreman za sledeći nivo, pa ga guraš prerano ili držiš predugo.</span>
+      </li>
+      <li style="display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--color-divider);">
+        <span style="flex:none;width:10px;height:10px;background:var(--color-accent);margin-top:9px;"></span>
+        <span style="line-height:1.55;">Daješ pasivne tretmane koji olakšaju za tren, a pacijent se vraća sa istim problemom.</span>
+      </li>
+      <li style="display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--color-divider);">
+        <span style="flex:none;width:10px;height:10px;background:var(--color-accent);margin-top:9px;"></span>
+        <span style="line-height:1.55;">Ne umeš da mu objasniš šta se dešava, pa gubiš poverenje.</span>
+      </li>
+      <li style="display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);">
+        <span style="flex:none;width:10px;height:10px;background:var(--color-accent);margin-top:9px;"></span>
+        <span style="line-height:1.55;">Nesiguran si kada da uputiš dalje, a kada možeš sam da tretiraš.</span>
+      </li>
+    </ul>
+    <p style="font-size:22px;line-height:1.4;font-family:var(--font-heading);font-weight:800;letter-spacing:-0.01em;margin:40px 0 0;max-width:28ch;">Ne fali ti znanje. Fali ti redosled.</p>
+    <p style="font-size:15px;color:var(--ink-70);max-width:60ch;margin:20px 0 0;">
+      Procene kažu da će oko osamdeset posto ljudi bar jednom u životu imati epizodu bola u leđima. To znači da ovo viđaš stalno, i da svaki put improvizuješ ispočetka.
+    </p>
+  </div>
+</section>
+
+<section class="reveal" style="position:relative;overflow:hidden;background:#0f171d;color:var(--color-bg);padding:var(--pad-y) 0;">
+  <div aria-hidden="true" style="position:absolute;inset:0;z-index:0;background:url('assets/resenje.png') center right/cover no-repeat;"></div>
+  <div aria-hidden="true" style="position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(15,23,29,.94) 0%,rgba(15,23,29,.80) 50%,rgba(15,23,29,.55) 100%);"></div>
+  <div style="position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent);margin-bottom:20px;">Rešenje</span>
+    <h2 style="font-size:clamp(32px,4.4vw,56px);line-height:1.05;letter-spacing:-0.02em;margin:0;max-width:18ch;color:var(--color-bg);">Vežba nije rešenje. Vežba je alat.</h2>
+    <p style="font-size:19px;line-height:1.65;color:color-mix(in srgb,var(--color-bg) 78%,transparent);max-width:60ch;margin:28px 0 0;">
+      Ova edukacija ti ne daje recept. Daje ti sistem odlučivanja koji možeš da primeniš i na pacijenta kakvog nikada nisi video. Razlika je ista kao između nekoga ko ima recept i nekoga ko ume da kuva.
+    </p>
+    <p style="font-size:19px;line-height:1.65;color:color-mix(in srgb,var(--color-bg) 78%,transparent);max-width:60ch;margin:20px 0 0;">
+      Dva dana uživo. Teorija samo koliko objašnjava odluke, ostalo praktičan rad u parovima. Testove izvodiš svojim rukama, uz korekciju predavača.
+    </p>
+  </div>
+</section>
+
+<section class="reveal" style="padding:var(--pad-y) 0;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Po čemu je drugačije</span>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 44px;max-width:22ch;">Većina kurseva prodaje tehnike. Ovaj te uči kako da razmišljaš.</h2>
+    <div style="display:grid;gap:0;">
+      <div class="featRow" style="display:grid;grid-template-columns:64px minmax(220px,320px) minmax(0,1fr);gap:20px clamp(24px,4vw,64px);align-items:baseline;padding:28px 0;border-top:2px solid var(--color-divider);">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;">01</span>
+        <h3 style="font-size:clamp(20px,2.2vw,26px);line-height:1.15;margin:0;">Učiš proces razmišljanja, ne listu vežbi</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:52ch;">Dobijaš sistem odlučivanja, ne recept za dijagnozu. Primenjuješ ga i na situaciju koju nikada nisi video.</p>
+      </div>
+      <div class="featRow" style="display:grid;grid-template-columns:64px minmax(220px,320px) minmax(0,1fr);gap:20px clamp(24px,4vw,64px);align-items:baseline;padding:28px 0;border-top:2px solid var(--color-divider);">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;">02</span>
+        <h3 style="font-size:clamp(20px,2.2vw,26px);line-height:1.15;margin:0;">Kriterijumi su merljivi, ne po osećaju</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:52ch;">Za svaku odluku postoji objektivan kriterijum: kada preći u sledeću fazu, kada je pacijent spreman za opterećenje, kada je gotov.</p>
+      </div>
+      <div class="featRow" style="display:grid;grid-template-columns:64px minmax(220px,320px) minmax(0,1fr);gap:20px clamp(24px,4vw,64px);align-items:baseline;padding:28px 0;border-top:2px solid var(--color-divider);">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;">03</span>
+        <h3 style="font-size:clamp(20px,2.2vw,26px);line-height:1.15;margin:0;">Aktivna terapija, ne pasivni tretmani</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:52ch;">Ako pacijent izađe samo opušteniji a nije naučio da pokreće telo drugačije, kupio si mu vreme, nisi rešio problem.</p>
+      </div>
+      <div class="featRow" style="display:grid;grid-template-columns:64px minmax(220px,320px) minmax(0,1fr);gap:20px clamp(24px,4vw,64px);align-items:baseline;padding:28px 0;border-top:2px solid var(--color-divider);">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;">04</span>
+        <h3 style="font-size:clamp(20px,2.2vw,26px);line-height:1.15;margin:0;">Kompletan put, ne fragmenti</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:52ch;">Od prvog kontakta sa pacijentom do povratka u teretanu ili na posao, uključujući prelaz iz rehabilitacije u trening sa tegovima.</p>
+      </div>
+      <div class="featRow" style="display:grid;grid-template-columns:64px minmax(220px,320px) minmax(0,1fr);gap:20px clamp(24px,4vw,64px);align-items:baseline;padding:28px 0;border-top:2px solid var(--color-divider);border-bottom:2px solid var(--color-divider);">
+        <span style="font-family:var(--font-heading);font-weight:800;font-size:16px;">05</span>
+        <h3 style="font-size:clamp(20px,2.2vw,26px);line-height:1.15;margin:0;">Praktičan rad, ne samo slajdovi</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:52ch;">Testove izvodiš u parovima, uz korekciju predavača. Ne gledaš kako neko drugi radi, radiš sam.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" style="padding:var(--pad-y) 0;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(32px,5vw,64px);align-items:start;">
+      <div>
+        <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Ko drži edukaciju</span>
+        <h2 style="font-size:clamp(26px,3.2vw,38px);line-height:1.12;letter-spacing:-0.015em;margin:0;">Novak, fizioterapeut sa preko petnaest godina prakse</h2>
+        <p style="font-size:18px;line-height:1.65;color:var(--ink-70);max-width:52ch;margin:24px 0 0;">
+          Vlasnik i osnivač Lokomoto Centra u Beogradu, klinike specijalizovane za fizikalnu rehabilitaciju. Petnaest godina radi sa pacijentima sa bolom u leđima.
+        </p>
+        <p style="font-size:18px;line-height:1.65;color:var(--ink-70);max-width:52ch;margin:18px 0 0;">
+          Sistem koji predaje nije teorija iz knjige. To je ono što svaki dan koristi u ordinaciji, sređeno tako da može da se prenese.
+        </p>
+      </div>
+      <div style="aspect-ratio:4/5;border:1px solid var(--color-divider);overflow:hidden;">
+        <img src="assets/predavac.png" alt="Novak, predavač" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" id="sadrzaj" style="padding:var(--pad-y) 0;background:var(--color-surface);">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Sadržaj kursa</span>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 48px;">Dva dana, od procene do otpusta</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(20px,3vw,32px);">
+      <div style="background:var(--color-bg);padding:clamp(28px,4vw,44px);border:2px solid var(--color-divider);border-radius:16px;">
+        <p style="font-family:var(--font-heading);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-accent);margin:0 0 6px;">Dan 1</p>
+        <h3 style="font-size:24px;margin:0 0 24px;">Procena i dijagnostika</h3>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:16px;">
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Kako razmišljamo o bolu i pokretu: biopsihosocijalni pristup, kapacitet i tolerancija tkiva</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Anatomija, kratko i funkcionalno, samo ono što koristiš u praksi</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Biomehanika: kako se kičma opterećuje, lumbo-pelvični ritam, koji pokret opterećuje koju strukturu</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Diferencijalna dijagnoza i crvene zastavice, i kada je snimak zaista potreban</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Praktični blok: testiranje uživo u parovima, izvođenje i tumačenje nalaza</li>
+        </ul>
+      </div>
+      <div style="background:var(--color-bg);padding:clamp(28px,4vw,44px);border:2px solid var(--color-divider);border-radius:16px;">
+        <p style="font-family:var(--font-heading);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-accent);margin:0 0 6px;">Dan 2</p>
+        <h3 style="font-size:24px;margin:0 0 24px;">Terapija i primena</h3>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:16px;">
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Proces razmišljanja terapeuta i zašto su vežbe samo alat</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Akutna faza: kako pacijenta bezbedno izvesti iz bolne faze</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Rehab faza: aktivna terapija i izbor vežbi na osnovu nalaza, ne po receptu</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Progresija u trening: trake, bučice, šipka, hex bar, kablovi i pliometrija</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Slučajevi iz prakse, rad u grupama, od procene do otpusta</li>
+        </ul>
+      </div>
+    </div>
+    <p style="font-size:16px;color:var(--ink-70);max-width:64ch;margin:28px 0 0;">
+      Sve povezuje jedan sistem: rehabilitacija je podeljena u tri faze, sa jasno definisanim objektivnim kriterijumima za prelazak iz jedne u drugu.
+    </p>
+  </div>
+</section>
+
+<section class="reveal" style="padding:var(--pad-y) 0;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Posle dva dana</span>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 44px;max-width:22ch;">Odlaziš sa sistemom koji primenjuješ već od ponedeljka</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0 clamp(32px,5vw,72px);">
+      <ul style="list-style:none;margin:0;padding:0;">
+        <li style="display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--color-divider);"><span style="color:var(--color-accent);flex:none;margin-top:3px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span style="line-height:1.55;">Za nekoliko minuta prepoznaješ da li pacijenta treba uputiti dalje ili možeš odmah da ga tretiraš.</span></li>
+        <li style="display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--color-divider);"><span style="color:var(--color-accent);flex:none;margin-top:3px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span style="line-height:1.55;">Izvodiš i, još važnije, tumačiš ključne testove za donja leđa.</span></li>
+        <li style="display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--color-divider);"><span style="color:var(--color-accent);flex:none;margin-top:3px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span style="line-height:1.55;">Razlikuješ diskus herniju od fasetnog sindroma, stenoze i nespecifičnog bola.</span></li>
+        <li style="display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);"><span style="color:var(--color-accent);flex:none;margin-top:3px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span style="line-height:1.55;">Procenjuješ kada je snimak potreban, a kada je nepotreban trošak i izvor straha za pacijenta.</span></li>
+      </ul>
+      <ul style="list-style:none;margin:0;padding:0;">
+        <li style="display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--color-divider);"><span style="color:var(--color-accent);flex:none;margin-top:3px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span style="line-height:1.55;">Slažeš plan terapije sa jasnom progresijom, od prve vežbe do punog opterećenja.</span></li>
+        <li style="display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--color-divider);"><span style="color:var(--color-accent);flex:none;margin-top:3px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span style="line-height:1.55;">Znaš tačno kada da promeniš fazu, po merljivim kriterijumima a ne po osećaju.</span></li>
+        <li style="display:flex;gap:16px;align-items:flex-start;padding:20px 0;border-top:1px solid var(--color-divider);border-bottom:1px solid var(--color-divider);"><span style="color:var(--color-accent);flex:none;margin-top:3px;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span style="line-height:1.55;">Sve to primenjuješ na realnog pacijenta, kroz slučajeve koje radiš na kursu.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" style="padding:var(--pad-y) 0;background:var(--color-surface);">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Šta odnosiš kući</span>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 40px;">Ne samo beleške. Alat spreman za ordinaciju.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(16px,2vw,24px);">
+      <div style="background:var(--color-bg);padding:28px;line-height:1.55;border:2px solid var(--color-divider);border-radius:16px;">Kompletan sistem procene sa baterijom testova i standardom za svaki test</div>
+      <div style="background:var(--color-bg);padding:28px;line-height:1.55;border:2px solid var(--color-divider);border-radius:16px;">Gotov obrazac za testiranje pacijenta, spreman za korišćenje u ordinaciji</div>
+      <div style="background:var(--color-bg);padding:28px;line-height:1.55;border:2px solid var(--color-divider);border-radius:16px;">Tabele diferencijalne dijagnoze za najčešća stanja donjih leđa i kuka, sa tim šta raditi a šta ne</div>
+      <div style="background:var(--color-bg);padding:28px;line-height:1.55;border:2px solid var(--color-divider);border-radius:16px;">Kriterijume za prelazak iz faze u fazu, u obliku jasnih lista za proveru</div>
+      <div style="background:var(--color-bg);padding:28px;line-height:1.55;border:2px solid var(--color-divider);border-radius:16px;">Kompletna skripta i handout materijali</div>
+      <div style="background:var(--color-bg);padding:28px;line-height:1.55;border:2px solid var(--color-divider);border-radius:16px;">Pristup WhatsApp grupi polaznika i praktično iskustvo koje izvodiš svojim rukama tokom kursa</div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" style="padding:var(--pad-y) 0;">
+  <div style="max-width:900px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Verovatno se pitaš</span>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 40px;">Da odgovorim odmah</h2>
+    <div style="display:grid;gap:0;">
+      <div style="padding:28px 0;border-top:2px solid var(--color-divider);">
+        <h3 style="font-size:20px;margin:0 0 12px;">„Već sam bio na kursevima za leđa.“</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:62ch;font-style:italic;">Ovaj ne uči nove tehnike, nego sistem odlučivanja koji povezuje ono što već znaš. Većini ne fali tehnika, fali redosled.</p>
+      </div>
+      <div style="padding:28px 0;border-top:2px solid var(--color-divider);">
+        <h3 style="font-size:20px;margin:0 0 12px;">„Imam malo iskustva, da li je za mene?“</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:62ch;font-style:italic;">Publika je namerno mešovita. Mlađima daje sistem od početka, iskusnima sređuje ono što su godinama skupljali.</p>
+      </div>
+      <div style="padding:28px 0;border-top:2px solid var(--color-divider);">
+        <h3 style="font-size:20px;margin:0 0 12px;">„Radim sa sportistima, ne sa akutnim pacijentima.“</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:62ch;font-style:italic;">Kurs pokriva ceo put, uključujući fazu jačanja sa šipkom, hex barom, kablovima i pliometrijom. Dakle povratak punom opterećenju i sportu.</p>
+      </div>
+      <div style="padding:28px 0;border-top:2px solid var(--color-divider);">
+        <h3 style="font-size:20px;margin:0 0 12px;">„Mogu li ovo da primenim odmah?“</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:62ch;font-style:italic;">Da. Dobijaš gotove obrasce i kriterijume, i uvežbavaš testove tokom kursa.</p>
+      </div>
+      <div style="padding:28px 0;border-top:2px solid var(--color-divider);border-bottom:2px solid var(--color-divider);">
+        <h3 style="font-size:20px;margin:0 0 12px;">„Ima li previše teorije?“</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;max-width:62ch;font-style:italic;">Teorija postoji samo koliko objašnjava odluke. Veliki deo oba dana je praktičan rad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" id="ponuda" style="position:relative;overflow:hidden;padding:var(--pad-y) 0;">
+  <div aria-hidden="true" style="position:absolute;inset:0;z-index:0;">
+    <div class="ponudaSlide" style="position:absolute;inset:0;background:url('assets/ponuda-1.png') center/cover no-repeat;opacity:1;transition:opacity 1s ease;"></div>
+    <div class="ponudaSlide" style="position:absolute;inset:0;background:url('assets/ponuda-2.png') center/cover no-repeat;opacity:0;transition:opacity 1s ease;"></div>
+    <div class="ponudaSlide" style="position:absolute;inset:0;background:url('assets/ponuda-3.png') center/cover no-repeat;opacity:0;transition:opacity 1s ease;"></div>
+    <div class="ponudaSlide" style="position:absolute;inset:0;background:url('assets/ponuda-4.png') center/cover no-repeat;opacity:0;transition:opacity 1s ease;"></div>
+    <div class="ponudaSlide" style="position:absolute;inset:0;background:url('assets/ponuda-5.png') center/cover no-repeat;opacity:0;transition:opacity 1s ease;"></div>
+    <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(243,242,242,.72) 0%,rgba(243,242,242,.6) 100%);"></div>
+  </div>
+  <div style="position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Ponuda</span>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 40px;">Šta dobijaš i pod kojim uslovima</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(24px,4vw,48px);align-items:stretch;">
+      <div style="border:2px solid var(--color-divider);padding:clamp(28px,4vw,44px);border-radius:16px;background:var(--color-bg);">
+        <p style="font-family:var(--font-heading);font-weight:800;font-size:22px;margin:0 0 24px;">Dvodnevna edukacija uživo</p>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:16px;">
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Dva dana edukacije uživo, 31.10.2026, Lokomoto centar, Beograd</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Kombinacija teorije i praktičnog rada u parovima</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Kompletna skripta i handout materijali</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Potvrda o prisustvu</li>
+          <li style="display:flex;gap:14px;line-height:1.5;"><span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>Pristup WhatsApp grupi polaznika</li>
+        </ul>
+      </div>
+      <div style="background:var(--color-text);color:var(--color-bg);padding:clamp(28px,4vw,44px);display:flex;flex-direction:column;gap:8px;border-radius:16px;">
+        <p style="font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:color-mix(in srgb,var(--color-bg) 65%,transparent);margin:0;">Cena</p>
+        <p style="font-family:var(--font-heading);font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1;margin:6px 0 0;color:var(--color-bg);">399 €</p>
+        <p style="font-size:15px;line-height:1.55;color:color-mix(in srgb,var(--color-bg) 78%,transparent);margin:14px 0 0;">Grupa je ograničena na 20 mesta. Namerno mala, da bi svako stigao da radi rukama i dobije korekciju.</p>
+        <a href="#rezervacija" class="btn btn-primary" style="font-size:15px;padding:14px 24px;margin-top:22px;align-self:flex-start;">Rezerviši mesto</a>
+        <p style="font-size:13px;line-height:1.5;color:color-mix(in srgb,var(--color-bg) 60%,transparent);margin:16px 0 0;">Edukacija nosi potvrdu o prisustvu. Ne nosi bodove i ne zamenjuje formalno obrazovanje ili licencu.</p>
+      </div>
+    </div>
+    <p style="font-size:13px;line-height:1.55;color:var(--ink-70);max-width:70ch;margin:28px 0 0;">Standardi i vremena zadržavanja koji se koriste u sistemu su klinički standard ove metodologije, radi uporedivosti odluka. Nisu validirane norme iz literature i ne predstavljam ih kao naučno dokazane granice.</p>
+  </div>
+</section>
+
+<section class="reveal" style="padding:var(--pad-y) 0;background:var(--color-surface);">
+  <div style="max-width:900px;margin:0 auto;padding:0 var(--pad-x);">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(28px,4vw,56px);">
+      <div>
+        <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:16px;">Garancija</span>
+        <h3 style="font-size:26px;line-height:1.15;margin:0 0 16px;">Bez rizika do mesec dana pre</h3>
+        <p style="margin:0;color:var(--ink-70);line-height:1.6;">Ako se predomisliš do mesec dana pre edukacije, vraćam ti ceo iznos. Posle tog roka refundacija nije moguća, jer je mesto već tvoje i grupa je zatvorena. Uplata ide na račun.</p>
+      </div>
+      <div id="rezervacija">
+        <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:16px;">Kako da rezervišeš</span>
+        <h3 style="font-size:26px;line-height:1.15;margin:0 0 16px;">Klikni i javi se</h3>
+        <p style="margin:0 0 24px;color:var(--ink-70);line-height:1.6;">Javljaš se i dobijaš podatke za uplatu na račun. Kada uplata legne, mesto je tvoje i dobijaš pristup WhatsApp grupi polaznika.</p>
+        <a href="mailto:" class="btn btn-primary" style="font-size:15px;padding:14px 24px;">Rezerviši mesto</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" style="padding:var(--pad-y) 0;">
+  <div style="max-width:900px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Ako ostane po starom</span>
+    <h2 style="font-size:clamp(26px,3.2vw,40px);line-height:1.12;letter-spacing:-0.015em;margin:0;max-width:24ch;">Za šest meseci viđaš iste pacijente sa istim problemom</h2>
+    <p style="font-size:18px;line-height:1.65;color:var(--ink-70);max-width:62ch;margin:24px 0 0;">
+      I dalje biraš vežbe po osećaju i objašnjavaš rezultat srećom ili pehom. Pacijenti koji ne napreduju odlaze kod nekoga ko ume da im kaže šta se dešava. Znanje ti nije problem. Redosled jeste, i on se ne sredi sam.
+    </p>
+  </div>
+</section>
+
+<section class="reveal" style="background:var(--color-accent);color:var(--color-bg);padding:clamp(72px,10vw,120px) 0;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <h2 style="font-size:clamp(34px,5vw,60px);line-height:1.03;letter-spacing:-0.02em;margin:0;max-width:20ch;color:var(--color-bg);">Odlaziš sa sistemom koji primenjuješ već od ponedeljka.</h2>
+    <div style="margin-top:40px;">
+      <a href="#rezervacija" class="btn" style="background:var(--color-bg);color:var(--color-accent);font-size:15px;padding:14px 24px;">Rezerviši mesto</a>
+    </div>
+    <p style="margin:26px 0 0;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:color-mix(in srgb,var(--color-bg) 80%,transparent);">31.10.2026 &nbsp;·&nbsp; Lokomoto centar, Beograd &nbsp;·&nbsp; 20 mesta</p>
+  </div>
+</section>
+
+<section class="reveal" style="padding:clamp(48px,7vw,80px) 0;">
+  <div style="max-width:900px;margin:0 auto;padding:0 var(--pad-x);">
+    <p style="font-size:17px;line-height:1.65;color:var(--ink-70);max-width:70ch;margin:0;">
+      <strong style="color:var(--color-text);font-family:var(--font-heading);font-weight:800;">P.S.</strong> Dvodnevna edukacija uživo, 31.10.2026 u Lokomoto centru u Beogradu, ograničena na 20 mesta, sa punom refundacijom do mesec dana pre. Rezerviši mesto dok grupa nije popunjena.
+    </p>
+  </div>
+</section>
+
+<section class="reveal" id="kako-do-nas" style="padding:var(--pad-y) 0;background:var(--color-surface);">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);">
+    <span style="display:block;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:20px;">Kako do nas</span>
+    <h2 style="font-size:clamp(28px,3.6vw,44px);line-height:1.1;letter-spacing:-0.015em;margin:0 0 40px;">Gde se održava edukacija</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(28px,4vw,56px);align-items:start;">
+      <div>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:24px;">
+          <li style="display:flex;gap:16px;align-items:flex-start;">
+            <span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span><span style="display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-70);margin-bottom:4px;">Adresa</span><span style="font-family:var(--font-heading);font-weight:800;font-size:20px;line-height:1.3;">Lokomoto centar</span><br /><span style="line-height:1.5;">Tabanovačka 27b, Autokomanda, Beograd</span></span>
+          </li>
+          <li style="display:flex;gap:16px;align-items:flex-start;">
+            <span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.4-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <span><span style="display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-70);margin-bottom:4px;">Telefon</span><a href="tel:+381114095924" style="font-family:var(--font-heading);font-weight:800;font-size:20px;">011/40-95-924</a></span>
+          </li>
+          <li style="display:flex;gap:16px;align-items:flex-start;">
+            <span style="color:var(--color-accent);flex:none;margin-top:2px;"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg></span>
+            <span><span style="display:block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-70);margin-bottom:4px;">E-mail</span><a href="mailto:lokomoto.centar@gmail.com" style="font-family:var(--font-heading);font-weight:800;font-size:20px;word-break:break-word;">lokomoto.centar@gmail.com</a></span>
+          </li>
+        </ul>
+        <a href="https://www.google.com/maps/search/?api=1&query=Tabanova%C4%8Dka%2027b%2C%20Beograd" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:15px;padding:14px 24px;margin-top:32px;">Otvori u Google mapama</a>
+      </div>
+      <a href="https://www.google.com/maps/search/?api=1&query=Tabanova%C4%8Dka%2027b%2C%20Beograd" target="_blank" rel="noopener" style="display:block;border:2px solid var(--color-divider);border-radius:16px;overflow:hidden;">
+        <img src="assets/mapa.png" alt="Mapa do Lokomoto centra, Tabanovačka 27b, Autokomanda, Beograd" style="width:100%;height:auto;display:block;" />
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer style="border-top:2px solid var(--color-divider);padding:40px 0;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 var(--pad-x);display:flex;gap:16px 32px;flex-wrap:wrap;align-items:center;justify-content:space-between;">
+    <img src="assets/logo.png" alt="Lokomoto Centar" style="height:72px;width:auto;" />
+    <p style="margin:0;font-size:13px;letter-spacing:.04em;color:var(--ink-70);">Lokomoto Centar · Fizikalna terapija i rehabilitacija · Beograd</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

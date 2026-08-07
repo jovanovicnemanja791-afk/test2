@@ -1,0 +1,105 @@
+/* Lokomoto Centar — standalone stylesheet (no design system, no framework).
+   Pure CSS3. Self-authored tokens + the few utility classes this page uses. */
+
+/* ── Design tokens ───────────────────────────────────────────── */
+:root {
+  /* base palette */
+  --color-bg: #f3f2f2;
+  --color-surface: #eae9e9;
+  --color-text: #201e1d;
+  --color-divider: color-mix(in srgb, #201e1d 40%, transparent);
+
+  /* brand accent (from logo) */
+  --color-accent: #0089bb;
+  --color-accent-600: #00719b;
+  --color-accent-700: #045d80;
+  --color-accent-800: #083f56;
+  --color-accent-100: #e6f3f9;
+
+  --ink-70: color-mix(in srgb, var(--color-text) 72%, transparent);
+
+  /* type */
+  --font-heading: "Archivo", system-ui, sans-serif;
+  --font-body: "Archivo", system-ui, sans-serif;
+
+  /* layout rhythm */
+  --pad-x: clamp(24px, 5vw, 48px);
+  --pad-y: clamp(64px, 9vw, 104px);
+}
+
+/* ── Base resets & typography ────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+p { margin: 0; }
+img { display: block; max-width: 100%; }
+a { color: var(--color-accent-700); text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: var(--color-accent-800); }
+:focus { outline: none; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+::selection { background: color-mix(in srgb, var(--color-accent) 28%, transparent); }
+
+/* ── Header / navigation ─────────────────────────────────────── */
+.nav { display: flex; align-items: center; }
+.nav a { color: inherit; text-decoration: none; }
+.nav a:not(.btn):hover { color: var(--color-accent-700); }
+
+/* ── Buttons ─────────────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  cursor: pointer; text-decoration: none;
+  font-family: var(--font-heading); font-weight: 800;
+  line-height: 1.2; color: var(--color-text);
+  background: transparent; border: 1px solid transparent;
+  padding: 10px 16px;
+}
+.btn:hover { text-decoration: none; }
+.btn-primary { background: var(--color-accent); color: var(--color-bg); }
+.btn-primary:hover { background: var(--color-accent-600); color: var(--color-bg); }
+.btn-primary:active { background: var(--color-accent-700); }
+
+/* ── Tags ────────────────────────────────────────────────────── */
+.tag {
+  display: inline-flex; align-items: center;
+  font-size: 11px; letter-spacing: 0.02em; padding: 3px 10px;
+}
+.tag-outline { border: 1px solid var(--color-accent); color: var(--color-accent); }
+
+/* ── Reveal-on-scroll animation (progressive enhancement) ────── */
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: no-preference) {
+  .rv { opacity: 0; transform: translateY(24px);
+    transition: opacity .7s cubic-bezier(.2,.65,.2,1), transform .7s cubic-bezier(.2,.65,.2,1); }
+  .rv.in { opacity: 1; transform: none; }
+}
+
+/* ── Mobile navigation (≤768px) ──────────────────────────────── */
+@media (max-width: 768px) {
+  #navLinks {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; align-items: stretch; gap: 2px;
+    background: var(--color-bg); border-bottom: 2px solid var(--color-divider);
+    padding: 8px clamp(20px,5vw,48px) 20px;
+    box-shadow: 0 10px 24px rgba(32,30,29,.10);
+  }
+  #navLinks.open { display: flex; }
+  #navLinks a { font-size: 17px; padding: 12px 0; }
+  #navLinks a.btn { margin-top: 8px; padding: 14px 20px; font-size: 15px; }
+  #navBurger { display: inline-flex; }
+  .featRow { grid-template-columns: 1fr; gap: 4px 0; padding: 22px 0; }
+}
